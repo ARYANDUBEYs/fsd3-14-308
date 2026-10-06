@@ -1,3 +1,8 @@
+import Book from "./components/Book"
+import Pen from "./componenets/Pen"
+import {books} from "./data/books"
+import {pens} from "./data/pens"
+
 const b1 = {
   picUrl:"https://m.media-amazon.com/images/I/41QOkKdG-GL._SX342_SY445_FMwebp_.jpg",
   bname: "React Book",
@@ -20,6 +25,16 @@ function Book(){
     </div>
   );
 }
+const products = {
+  {title: "Cabbage", id: 1, isFruit: false}
+  {title: "Potato", id: 1, isFruit: false}
+  {title: "Banana", id: 1, isFruit: true}
+  {title: "Apple", id: 1, isFruit: true}
+}
+
+const ListItem = products.map((item) => <li>{item.title}</li>)
+
+console.log(ListItem);
 
 
 export default function App(){
